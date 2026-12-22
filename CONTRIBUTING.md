@@ -11,6 +11,15 @@
 // Description: 
 // Version: 
 // Other thing here
-
+```
 # Steps
+## Step 1
+Make a issue to contact the developers.
+## Step 2
+After you make a issue with the contact label, we will know.
+## Step 3
+Make a pull request with the "submissions" label. 
+### Note
+Make sure to set it to make it form this branch to the "maker" branch.
+
 
